@@ -13,7 +13,7 @@
     firefox
     jellyfin-media-player
     keepassxc
-    libreoffice-fresh
+    libreoffice
     pinta
     vlc
   ];

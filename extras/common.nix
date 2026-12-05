@@ -41,18 +41,22 @@
     # Enable Avahi for detection of hosts
     avahi = {
       enable = true;
-      ipv4 = true;
       nssmdns4 = true;
-      ipv6 = true;
       nssmdns6 = true;
       openFirewall = true;
-      publish = {
-        enable = true;
-        addresses = true;
-        domain = true;
-        hinfo = true;
-        userServices = true;
-        workstation = true;
+      settings = {
+        server = {
+          use-ipv4 = true;
+          use-ipv6 = true;
+        };
+        publish = {
+          disable-publishing = false;
+          disable-user-service-publishing = false;
+          publish-domain = true;
+          publish-workstation = true;
+          publish-hinfo = true;
+          publish-addresses = true;
+        };
       };
     };
 
