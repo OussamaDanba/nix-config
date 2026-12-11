@@ -166,7 +166,7 @@ in {
       volumes = ["home-assistant:/config"];
       environment.TZ = "Europe/Amsterdam";
       # Note: Tag needs to change in order for it to be updated
-      image = "ghcr.io/home-assistant/home-assistant:2026.12.0";
+      image = "ghcr.io/home-assistant/home-assistant:2026.12.2";
       extraOptions = [
         "--network=host"
         # Needed to make DHCP discovery work
